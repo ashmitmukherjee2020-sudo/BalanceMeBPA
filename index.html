@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BalanceMe</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script>
+<script defer src="motion.js"></script>
+</head>
+<body>
+<main>
+<section class="journey" id="top" aria-labelledby="name">
+<div class="stage">
+<header>
+<a class="brand" href="#top"><img src="assets/mark.svg" alt="">BalanceMe</a>
+<nav><a href="#learn">Learn</a><a href="#sources">Sources</a><a href="#about">About <span aria-hidden="true">↗</span></a></nav>
+</header>
+<div class="intro"><h1 id="name">BalanceMe</h1><p data-copy="intro">(insert text here)</p></div>
+<div class="world" aria-hidden="true"><div class="sun"></div><img src="assets/hills.svg" alt=""></div>
+<div class="device">
+<div class="phone"><img id="picture" src="assets/night.svg" alt="A crescent moon above mountains at night"><i></i></div>
+</div>
+<div class="reveal"><p data-copy="reflection">(insert text here)</p></div>
+<a class="down" href="#learn" aria-label="Skip animation and go to Learn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+</div>
+</section>
+<section class="page" id="learn">
+<h2 data-copy="riskHeading"></h2>
+<div class="topics" id="risks"></div>
+<a class="skip" href="#benefits">Skip to benefits ↓</a>
+</section>
+<section class="dawn" aria-labelledby="turn">
+  <div class="sky">
+    <div class="daylight" aria-hidden="true"></div>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="orbit" aria-hidden="true">
+      <div class="moon"></div>
+      <div class="sunrise"></div>
+    </div>
+    <img src="assets/hills.svg" class="ridge" alt="">
+    <h2 id="turn" data-copy="transition"></h2>
+  </div>
+</section>
+<section class="page" id="benefits">
+<h2 data-copy="benefitHeading"></h2>
+<div class="topics" id="positives"></div>
+</section>
+<template id="card">
+  <article>
+    <img class="art" alt="" width="320" height="216">
+    <h3></h3>
+    <p class="statement"></p>
+    <details>
+      <summary><span class="open-label"></span><span class="close-label"></span><span class="skip context"></span></summary>
+      <p class="explain"></p>
+      <p class="citations"></p>
+    </details>
+  </article>
+</template>
+<section class="page row" id="sources"><h2>Works Cited</h2><div id="references"></div></section>
+<section class="page row" id="about"><h2>About</h2><p data-copy="about"></p></section>
+</main>
+<footer><a class="brand" href="#top"><img src="assets/mark.svg" alt="">BalanceMe</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
