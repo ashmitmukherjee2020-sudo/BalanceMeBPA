@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forum · BalanceMe</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+
+<script defer src="forum.js"></script>
+</head>
+<body class="community">
+
+<header>
+<a class="brand" href="index.html#top"><img src="assets/mark.svg" alt="">BalanceMe</a>
+<nav aria-label="Main"><a href="index.html#learn">Risks</a><a href="index.html#benefits">Benefits</a><a aria-current="page" href="forum.html">Forum</a><a href="index.html#sources">Sources</a><a href="index.html#about">About <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main>
+<section class="banner">
+<div><h1>Forum</h1><p>What’s working for you? Share a screen habit or ask a question.</p></div>
+<img src="assets/connection.svg" alt="">
+</section>
+<section class="board" aria-label="Discussions">
+<div class="tools"><h2>Discussions</h2><button id="new">＋ New topic</button></div>
+<p class="notice">Posts and replies are public under your GitHub username. Keep personal details private and respect different routines.</p>
+<div id="filters" role="group" aria-label="Filter by topic"></div>
+<div class="tools"><input type="search" id="query" aria-label="Search loaded discussions" placeholder="Search discussions"><button id="refresh">Refresh ↻</button></div>
+<p role="status" id="status"></p>
+<div id="threads"></div>
+<button id="next" hidden>Load older threads</button>
+<p><a id="all">View on GitHub ↗</a></p>
+</section>
+<dialog aria-labelledby="compose"><form>
+<h2 id="compose">New topic</h2>
+<label>Category<select id="category"></select></label>
+<label>Question<input id="question" maxlength="110" required></label>
+<p>Continue to GitHub to add details and publish your question as a public issue. Keep the category prefix in the title so it appears here.</p>
+<div class="tools"><button type="button" id="cancel">Cancel</button><button>Continue to GitHub ↗</button></div>
+</form></dialog>
+</main></body></html>
